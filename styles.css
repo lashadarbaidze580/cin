@@ -1,0 +1,108 @@
+body{
+    background-color: hsl(148, 38%, 91%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+p{
+    color: hsl(186, 15%, 59%);
+}
+
+
+.test1{
+color: hsl(187, 24%, 22%);
+font-size: 24px;
+}
+
+.in1{
+    width: 240px;
+    height: 34px;
+}
+
+
+
+
+body{
+    background-color: hwb(169 5% 51%);
+}
+p{
+    color: hsl(186, 15%, 59%);
+}
+
+.deda{
+    background-color: white;
+    width: 600px;
+    height: 75vh;
+    padding: 15px;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.test1{
+color: hsl(187, 24%, 22%);
+font-size: 24px;
+}
+
+.in1{
+    width: 240px;
+    height: 34px;
+    border-radius: 5px;
+    border-width: 0.5px;
+}
+.in2{
+    width: 240px;
+    height: 34px;
+    border-radius: 5px;
+    border-width: 0.5px;
+    margin-left: 15px;
+}
+.pit2{
+    margin-top: 59px;
+    margin-left: 15px;
+}
+
+.in3{
+    width: 440px;
+    height: 34px;
+    border-radius: 8px;
+    border-width: 0.5px;
+}
+.top{
+    display: flex;
+}
+.pit3{
+    margin-top: 20px;
+}
+.in3{
+    width: 560px;
+    height: 40px;
+    border-radius: 5px;
+    border-width: 0.3px;
+}
+
+.in5{
+    width: 580px;
+    height: 160px;
+    border-radius: 5px;
+    border-width: 0.3px;
+}
+
+.in6{
+    margin-top: 35px;
+}
+.pit6{
+    margin-top: 35px;
+}
+.btn1{
+    background-color: hsl(169, 82%, 27%);
+    width: 500px;
+    height: 40px;
+    color: white;
+    margin-top: 75px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 20px;
+}
